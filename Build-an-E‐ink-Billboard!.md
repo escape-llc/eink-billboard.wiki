@@ -29,6 +29,8 @@
 - Load the Micro-SD card; it slides in without a clicking in
 - Affix the 40-pin header extension onto the Pi's 40-pin GPIO header
 
+<img width="256" alt="20261102_171404" src="https://github.com/user-attachments/assets/c631771d-e1f7-4f42-b7f6-43d72a450b9c" />
+
 ## Prep Your Pimoroni Display
 - Unbox your Display
 - Handle Carefully!  It is Glass!
