@@ -5,6 +5,8 @@
 - Raspberry Pi 3 B+ (1GB)
 - Pimoroni Inky Impression 7.3" display
 - Micro-SD card (16GB+)
+- Micro-SD Flash Device
+  - E.g. CanaKit USB Micro-SD Card Reader
 - PSU with USB-Micro plug
 - Frame (not available at this time)
 - Raspberry Pi Imager Software (install from The Internet)
