@@ -18,9 +18,9 @@
 - Load it into your "Adapter"
 - Insert into a USB port On Your Workstation (not the PI)
 - Run the Raspberry Pi Imager Software
-- Select Raspberry Pi Lite Trixie
-- Configure your WiFi for best outcome
-- Set up your user; Password method is easiest
+  - Select Raspberry Pi Lite Trixie
+  - Configure your WiFi for best outcome
+  - Set up your user; Password method is easiest
 
 ## Prep Your RPI
 - Unbox your RPi
