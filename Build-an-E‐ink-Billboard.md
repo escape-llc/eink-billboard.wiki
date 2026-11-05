@@ -67,6 +67,9 @@ If you are comfortable with some light assembly and running the Imager Software,
 
 - SSH into the system; don't forget your password!
 - Run the curl bootstrap command
+```
+curl -fsSL https://raw.githubusercontent.com/escape-llc/eink-billboard/master/deploy/bootstrap.sh | bash
+```
 - Follow the prompts
 - Reboot
 
