@@ -36,14 +36,23 @@
 - Handle Carefully!  It is Glass!
 - Set picture side down on its bubble wrap
 - Peel off the orange stickers from the standoff pins
+<img width="256" alt="20261102_171542" src="https://github.com/user-attachments/assets/7c72536e-be38-408a-84e1-6b295e50aef5" />
+<img width="256" alt="20261102_171548" src="https://github.com/user-attachments/assets/b59ae242-87ac-4e18-aa54-93278a430980" />
+<img width="256" alt="20261102_171545" src="https://github.com/user-attachments/assets/fa8ac2c8-a481-49be-a043-882ba571652d" />
+
 - Hand tighten the standoffs into their pins
+<img width="256" alt="20261102_171736" src="https://github.com/user-attachments/assets/64b5e644-7b9c-4b5f-946d-f85332589e06" />
+
 - Carefully position the RPi over the 40-pin socket on the panel
 - Insert the stand-off screws one-by-one and attach them to the standoffs
+<img width="256" alt="20261103_143406" src="https://github.com/user-attachments/assets/c14fbfc2-3c40-4bb3-b233-a338024507ab" />
 
 ## Final Prep
 - Attach the Micro-USB to the power coupling
 - Plug it in!
 - System should be booted and on your network within 5 minutes; be patient
+<img width="256" alt="20261103_144444" src="https://github.com/user-attachments/assets/0d12c512-8c9f-44d9-a7da-8f792c281b04" />
+
 - SSH into the system; don't forget your password!
 - Run the curl bootstrap command
 - Follow the prompts
