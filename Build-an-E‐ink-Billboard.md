@@ -8,6 +8,7 @@ If you are comfortable with some light assembly and running the Imager Software,
   - Plenty of horsepower for this project
   - Prototyped on a Pi 5 w/o a panel
 - Pimoroni Inky Impression 7.3" display
+  - It auto-detects; all 3 sizes should work
 - Micro-SD card (16GB+)
 - Micro-SD Flash Device
   - E.g. CanaKit USB Micro-SD Card Reader
