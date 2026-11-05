@@ -29,6 +29,7 @@
 - Unload the Micro-SD from the USB "holster" you flashed it in
 - Load the Micro-SD card to the Pi; it slides in without clicking in
 - Affix the 40-pin header extension onto the Pi's 40-pin GPIO header
+  - Comes in the Pimoroni box; fish it out
 <img width="256" alt="20261102_171404" src="https://github.com/user-attachments/assets/c631771d-e1f7-4f42-b7f6-43d72a450b9c" />
 
 ## Prep Your Pimoroni Display
