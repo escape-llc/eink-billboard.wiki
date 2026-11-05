@@ -71,6 +71,8 @@
 
 At this point, you should be running and the initial Claim Device page should display.
 
+<img width="256" alt="20261103_173821" src="https://github.com/user-attachments/assets/16e6782c-5faf-4331-b992-79f29d1c34cd" />
+
 - The easiest way to proceed: scan the QR code from your phone
   - Alternate way: open Web Application URL in your browser
 - This takes you to the Web Application Claim Device dialog
@@ -83,6 +85,8 @@ At this point, you should be running and the initial Claim Device page should di
 
 At this point, you should see the No Playlist page display.  Use the Web Application to create your first playlist.
 
+<img width="256" alt="20261103_174611" src="https://github.com/user-attachments/assets/792dd371-0fde-41b7-803b-156382de6974" />
+
 > At some point, there will be a Starter Playlist
 
 ### Set Your Location
@@ -90,3 +94,7 @@ At this point, you should see the No Playlist page display.  Use the Web Applica
 > Not Required, but some features won't be available.
 
 Many features require your location to be useful: Weather, Sundial, Transit.
+
+<img width="256" alt="20261103_175231" src="https://github.com/user-attachments/assets/e74d16b2-0ff8-4c29-b5b7-06425323a5f2" />
+<img width="256" alt="20261103_175539" src="https://github.com/user-attachments/assets/86f08cc5-a6ae-4d5e-80c1-421084de0af3" />
+
