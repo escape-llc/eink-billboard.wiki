@@ -21,12 +21,13 @@ If you are comfortable with some light assembly and running the Imager Software,
 
 ## Flash Your Micro-SD Card
 - Locate your Micro-SD card
+  - Mine came taped to the box in a plastic bag
 - Load it into your "Adapter"
 - Insert into a USB port On Your Workstation (not the PI)
 - Run the Raspberry Pi Imager Software
   - Select Raspberry Pi Lite Trixie
-  - Configure your WiFi for best outcome
-  - Set up your user; Password method is easiest
+  - Set up the WiFi so it auto-connects on first boot
+  - Set up the user; Password method is easiest
 
 ## Prep Your RPI
 - Unbox your RPi
