@@ -1,5 +1,7 @@
 > Follow along with us as we build the Very First One!
 
+If you are comfortable with some light assembly and running the Imager Software, you can have your very own E-ink Billboard.
+
 ## What You Need
 
 - Raspberry Pi 3 B+ (1GB)
