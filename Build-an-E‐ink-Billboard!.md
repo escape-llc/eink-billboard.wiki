@@ -45,7 +45,7 @@
 
 - Carefully position the RPi over the 40-pin socket on the panel
 - Engage the 40-pin header extender into the 40-pin socket on the panel
-  - BE GENTILE! Did we mention this thing is GLASS!?
+  - BE GENTLE! Did we mention this thing is GLASS!?
 - Insert the stand-off screws one-by-one and attach them to the standoffs
 <img width="256" alt="20261103_143406" src="https://github.com/user-attachments/assets/c14fbfc2-3c40-4bb3-b233-a338024507ab" />
 
