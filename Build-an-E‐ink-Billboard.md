@@ -27,6 +27,7 @@ If you are comfortable with some light assembly and running the Imager Software,
 - Insert into a USB port On Your Workstation (not the PI)
 - Run the Raspberry Pi Imager Software
   - Select Raspberry Pi Lite Trixie
+    - *Do Not* install Desktop version!
   - Set up the WiFi so it auto-connects on first boot
   - Set up the user; Password method is easiest
 
