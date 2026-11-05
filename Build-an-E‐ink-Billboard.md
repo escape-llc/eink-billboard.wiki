@@ -28,14 +28,14 @@
   - On the 3B+ it's on the underside of the circuit board
 - Unload the Micro-SD from the USB "holster" you flashed it in
 - Load the Micro-SD card to the Pi; it slides in without clicking in
+- Open the Pimoroni box and obtain the 40-pin header extension
 - Affix the 40-pin header extension onto the Pi's 40-pin GPIO header
-  - Comes in the Pimoroni box; fish it out
 <img width="256" alt="20261102_171404" src="https://github.com/user-attachments/assets/c631771d-e1f7-4f42-b7f6-43d72a450b9c" />
 
 ## Prep Your Pimoroni Display
-- Unbox your Display
+- Remove your Display from its bubble wrap; use it as a mat for following steps
 - Handle Carefully!  It is Glass!
-- Set picture side down on its bubble wrap
+- Set picture side down on the bubble wrap
 - Peel off the orange stickers from the standoff pins
 <img width="256" alt="20261102_171542" src="https://github.com/user-attachments/assets/7c72536e-be38-408a-84e1-6b295e50aef5" />
 <img width="256" alt="20261102_171548" src="https://github.com/user-attachments/assets/b59ae242-87ac-4e18-aa54-93278a430980" />
