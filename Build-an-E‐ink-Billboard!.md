@@ -10,6 +10,9 @@
 - Raspberry Pi Imager Software (install from The Internet)
 - Very Tiny Philips Screwdriver (like for Glasses Repair)
 
+<img width="256" alt="20261031_140723" src="https://github.com/user-attachments/assets/96053a3f-dda0-4399-aafb-364733d9fc94" />
+<img width="256" alt="20261102_170751" src="https://github.com/user-attachments/assets/d142f203-5fbe-4b13-a6a2-112764553853" />
+
 ## Flash Your Micro-SD Card
 - Locate your Micro-SD card
 - Load it into your "Adapter"
